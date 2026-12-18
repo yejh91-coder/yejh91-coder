@@ -2,7 +2,7 @@
 
 Mechanical and process engineer with 17+ years of experience in polysilicon manufacturing, PVD coating, semiconductor etching and chemical supply systems, from design review through commissioning and production.
 
-[View my Mechanical Engineering Portfolio](https://github.com/yejh91-coder/yejh91-coder/blob/main/PORTFOLIO.md)
+[View my Chemical and Mechanical Engineering Portfolio (PDF)](https://github.com/yejh91-coder/yejh91-coder/blob/main/Hyoseop_Shin_Mechanical_and_Chemical_Engineering_Portfolio%202.pdf)
 
 ## Selected Projects
 
